@@ -166,7 +166,7 @@ function LoginComponent() {
 
 export default function LoginPage() {
   return (
-<GoogleOAuthProvider clientId="816512365935-polso7se6f664o3qo2qpsav145uo0p13.apps.googleusercontent.com">
+<GoogleOAuthProvider clientId="221878465173-tggq7abqtnmn2di7f214lvgaevenk7dn.apps.googleusercontent.com">
         <LoginComponent />
     </GoogleOAuthProvider>
   );
